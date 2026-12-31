@@ -19,7 +19,8 @@
 <meta name="twitter:description" content="Explore Ghamandi Music, the independent Mumbai label behind Rajnish D. Hear Indian electronic music, folk and Krishna bhakti, and discover the Govinda Gopala EP.">
 <meta name="twitter:image" content="https://www.ghamandimusic.in/brand/backgrounds/headphones.webp">
 <meta name="twitter:image:alt" content="A listener in headphones against a red and black background">
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -46,6 +47,9 @@
           "@id": "https://www.ghamandimusic.in/#creator"
         },
         {
+          "@id": "https://ghamandimusic.in"
+        },
+        {
           "@id": "https://www.ghamandimusic.in/#label"
         }
       ],
@@ -63,18 +67,83 @@
       "image": "https://www.ghamandimusic.in/brand/backgrounds/headphones.webp"
     },
     {
-      "@type": "Organization",
+      "@type": ["Organization", "RecordLabel"],
       "@id": "https://www.ghamandimusic.in/#label",
       "name": "Ghamandi Music",
       "url": "https://www.ghamandimusic.in/",
       "logo": "https://www.ghamandimusic.in/brand/logos/icon-minimal-800x800.png",
       "slogan": "Music Beyond Ego",
       "description": "Independent music label in Mumbai, India.",
+      "founder": {
+        "@id": "https://www.ghamandimusic.in/#creator"
+      },
+      "location": {
+        "@type": "Place",
+        "name": "Mumbai, Maharashtra, India"
+      }
+    },
+    {
+      "@type": "MusicGroup",
+      "@id": "https://ghamandimusic.in",
+      "name": "Ghamandi Music",
+      "alternateName": ["Ghamandi", "GHAMANDI"],
+      "url": "https://www.ghamandimusic.in/",
+      "image": "https://www.ghamandimusic.in/brand/backgrounds/headphones.webp",
+      "logo": "https://www.ghamandimusic.in/brand/logos/icon-minimal-800x800.png",
+      "description": "Ghamandi Music is a Mumbai-based Indian electronic, folk, and devotional fusion music project created by producer, composer, and lyricist Rajnish D.",
+      "disambiguatingDescription": "Mumbai-based Indian electronic and devotional fusion project by Rajnish D (spelled with one 'm'), distinct from regional Haryanvi/Bhojpuri songs titled Ghamandi and the artist Ghammandi.",
+      "genre": [
+        "Indian Electronic Music",
+        "Indian Folk Fusion",
+        "Krishna Bhakti",
+        "House",
+        "Jazz Breakbeats"
+      ],
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "Mumbai, Maharashtra, India"
+      },
+      "founder": {
+        "@id": "https://www.ghamandimusic.in/#creator"
+      },
+      "member": [
+        {
+          "@type": "OrganizationRole",
+          "member": {
+            "@id": "https://www.ghamandimusic.in/#creator"
+          },
+          "roleName": ["Artist", "Music Producer", "Composer", "Lyricist"]
+        }
+      ],
+      "recordLabel": {
+        "@id": "https://www.ghamandimusic.in/#label"
+      },
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "MusicBrainz Artist ID",
+          "value": "9e05cab9-c251-407c-a8f2-757014ce4f8a",
+          "url": "https://musicbrainz.org"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Spotify Artist ID",
+          "value": "0s8DZlulgkB7yojG7oUnVz"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "Apple Music Artist ID",
+          "value": "6812055579"
+        }
+      ],
       "sameAs": [
+        "https://musicbrainz.org",
         "https://open.spotify.com/artist/0s8DZlulgkB7yojG7oUnVz",
         "https://music.apple.com/in/artist/ghamandi-music/6812055579",
         "https://www.instagram.com/ghamandimusic/",
-        "https://www.youtube.com/@Ghamandi-Music"
+        "https://www.youtube.com/@Ghamandi-Music",
+        "https://youtube.com",
+        "https://youtube.com"
       ]
     },
     {
@@ -82,9 +151,14 @@
       "@id": "https://www.ghamandimusic.in/#creator",
       "name": "Rajnish D",
       "jobTitle": "Music producer, composer and lyricist",
-      "affiliation": {
-        "@id": "https://www.ghamandimusic.in/#label"
-      },
+      "affiliation": [
+        {
+          "@id": "https://www.ghamandimusic.in/#label"
+        },
+        {
+          "@id": "https://ghamandimusic.in"
+        }
+      ],
       "memberOf": {
         "@type": "Organization",
         "name": "The Indian Performing Right Society Limited",
@@ -113,10 +187,14 @@
       "@id": "https://www.ghamandimusic.in/#govinda-gopala",
       "name": "Govinda Gopala",
       "albumReleaseType": "https://schema.org/EPRelease",
+      "datePublished": "2027-01-15",
       "genre": [
         "Krishna Bhakti",
         "Indian electronic music"
       ],
+      "byArtist": {
+        "@id": "https://ghamandimusic.in"
+      },
       "recordLabel": {
         "@id": "https://www.ghamandimusic.in/#label"
       },
@@ -136,35 +214,60 @@
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "Wake.Pay.Repeat",
-          "url": "https://www.youtube.com/watch?v=qd8t6vhoZvM",
-          "image": "https://www.ghamandimusic.in/releases/wake-pay-repeat/cover.jpg"
+          "item": {
+            "@type": "MusicRecording",
+            "name": "Wake.Pay.Repeat",
+            "duration": "PT2M19S",
+            "url": "https://www.youtube.com/watch?v=qd8t6vhoZvM",
+            "image": "https://www.ghamandimusic.in/releases/wake-pay-repeat/cover.jpg",
+            "byArtist": { "@id": "https://ghamandimusic.in" },
+            "creator": { "@id": "https://www.ghamandimusic.in/#creator" }
+          }
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "My Neon Heartbeat",
-          "url": "https://www.youtube.com/watch?v=onOo-ZusQ5g",
-          "image": "https://www.ghamandimusic.in/releases/my-neon-heartbeat/cover.jpg"
+          "item": {
+            "@type": "MusicRecording",
+            "name": "My Neon Heartbeat",
+            "duration": "PT3M17S",
+            "url": "https://www.youtube.com/watch?v=onOo-ZusQ5g",
+            "image": "https://www.ghamandimusic.in/releases/my-neon-heartbeat/cover.jpg",
+            "byArtist": { "@id": "https://ghamandimusic.in" },
+            "creator": { "@id": "https://www.ghamandimusic.in/#creator" }
+          }
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Hu Ke Naare",
-          "url": "https://www.youtube.com/watch?v=iMqjXQb5BLQ",
-          "image": "https://www.ghamandimusic.in/releases/hu-ke-naare/cover.webp"
+          "item": {
+            "@type": "MusicRecording",
+            "name": "Hu Ke Naare",
+            "duration": "PT4M36S",
+            "url": "https://www.youtube.com/watch?v=iMqjXQb5BLQ",
+            "image": "https://www.ghamandimusic.in/releases/hu-ke-naare/cover.webp",
+            "byArtist": { "@id": "https://ghamandimusic.in" },
+            "creator": { "@id": "https://www.ghamandimusic.in/#creator" }
+          }
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "Parshuram (Prateeksha)",
-          "url": "https://www.youtube.com/watch?v=sTfiblLBdv4",
-          "image": "https://www.ghamandimusic.in/releases/parshuram-prateeksha/cover.webp"
+          "item": {
+            "@type": "MusicRecording",
+            "name": "Parshuram (Prateeksha)",
+            "duration": "PT4M11S",
+            "url": "https://www.youtube.com/watch?v=sTfiblLBdv4",
+            "image": "https://www.ghamandimusic.in/releases/parshuram-prateeksha/cover.webp",
+            "byArtist": { "@id": "https://ghamandimusic.in" },
+            "creator": { "@id": "https://www.ghamandimusic.in/#creator" }
+          }
         }
       ]
     }
   ]
-}</script>
+}
+</script>
 <link rel="icon" href="brand/logos/icon-minimal-800x800.png"><link rel="stylesheet" href="style.css"></head>
 <body id="home">
 <svg style="display:none" xmlns="http://www.w3.org/2000/svg"><symbol id="spotify" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11"/><path stroke="black" stroke-width="1.8" stroke-linecap="round" fill="none" d="M5 8q7-2.3 14 1.2M6 12q6-2 12 1.1M7 15.7q5-1.6 10 1"/></symbol><symbol id="apple" viewBox="0 0 24 24"><path d="M21 17c-.6 1.6-2.5 5.7-5 5.5-1.5-.1-2.2-.9-4-.9s-2.6 1-4.1.9C4.5 22.3 1 15 2.4 10.2 3.4 6.5 7 5 10 6.3c2.5 1.1 2.6.4 5.2-.3 2.5-.6 4.7.3 6 2-4 2.3-3.7 7.2-.2 9M12 5.5c0-2.8 2.3-5 5-5-.1 2.6-2.2 5.1-5 5"/></symbol><symbol id="insta" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2.1" fill="none"><rect x="2.5" y="2.5" width="19" height="19" rx="5.6"/><circle cx="12" cy="12" r="4.5"/></g><circle cx="17.9" cy="6.3" r="1.3"/></symbol><symbol id="play" viewBox="0 0 24 24"><path d="M5 3Q5 1 7 2L22 11Q23 12 22 13L7 22Q5 23 5 21Z"/></symbol></svg>
